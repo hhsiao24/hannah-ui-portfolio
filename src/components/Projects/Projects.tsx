@@ -4,6 +4,7 @@ import breadboard from '/src/assets/breadboardBakery.jpg';
 import outline from '/src/assets/robotOutline.png';
 import { Container, Image, Stack, Text, Title } from '@mantine/core';
 import { Label } from './Label';
+import { LearningPathwaysProject } from './LearningPathwaysProject';
 import {useElementSize} from "@mantine/hooks";
 
 export const Projects = () => {
@@ -20,7 +21,7 @@ export const Projects = () => {
         Projects
       </Title>
       <Text ta="center" pb={80}>
-        hover for more information!
+        Hover over the callouts for more information.
       </Text>
       <Stack justify="center" align="center" pb={100}>
         <Container fluid p={0} style={{ position: 'absolute', height, width }}>
@@ -91,6 +92,7 @@ export const Projects = () => {
             />
         </Container>
         <Image src={outline} w="30%" ref={ref} />
+        <LearningPathwaysProject />
       </Stack>
     </Container>
   );
